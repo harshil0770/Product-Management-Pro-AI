@@ -1,0 +1,45 @@
+.dashboard {
+    margin-bottom: var(--space-12);
+}
+
+.dashboard-title {
+    margin-bottom: var(--space-6);
+    font-size: 1.75rem;
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.charts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: var(--space-4);
+}
+
+.chart-card {
+    padding: var(--space-6);
+    border-radius: var(--radius-xl);
+    transition: all var(--transition-base);
+}
+
+.chart-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+}
+
+.chart-card h3 {
+    margin-bottom: var(--space-4);
+    font-size: 1.125rem;
+    color: var(--text-secondary);
+}
+
+@media (max-width: 768px) {
+    .charts-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .chart-card {
+        grid-column: span 1 !important;
+    }
+}
